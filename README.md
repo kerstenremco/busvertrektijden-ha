@@ -1,6 +1,6 @@
 # HACS bus vertrektijden
 
-An Home Assistant HACS integration that displays upcoming bus departures in **real time** for a specific bus stop.
+An Home Assistant integration that displays upcoming bus departures in **real time** for a specific bus stop.
 
 > Note: This integration only works for bus stops located in the Netherlands 🇳🇱.
 
